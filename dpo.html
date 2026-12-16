@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>DPO Desk | DPDP Act compliance, managed for you | Avanzo Solutions</title>
+  <meta name="description" content="DPO Desk is an online platform and DPO-as-a-service that helps companies follow India's Digital Personal Data Protection Act, 2023." />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Raleway:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --blue: #0a3cff; --red: #e0263f; --ink: #0f172a; --muted: #5b6478; --line: #e3e8f0; --bg: #f6f8fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Inter", system-ui, sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    h1, h2 { font-family: "Raleway", sans-serif; letter-spacing: -0.01em; margin: 0; }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; }
+    a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    header .wrap { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    /* logo.png has a lot of empty padding, so crop it to the visible mark */
+    .brand { display: block; height: 58px; overflow: hidden; }
+    .brand img { height: 124px; width: auto; margin-top: -31px; }
+    .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 15px; color: #fff; background: var(--blue); }
+
+    main .wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: start; padding-top: 80px; padding-bottom: 96px; }
+    .about { position: sticky; top: 32px; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: linear-gradient(90deg, var(--blue), var(--red)); }
+    h1 { margin-top: 16px; font-size: clamp(34px, 4.2vw, 52px); font-weight: 800; line-height: 1.12; }
+    .about p { margin-top: 18px; font-size: 18px; color: var(--muted); }
+    .about .btn { margin-top: 30px; }
+
+    .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .item { display: flex; gap: 18px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+    .icon { flex: none; width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), var(--red)); }
+    .icon svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    h2 { font-size: 18px; font-weight: 700; line-height: 1.4; }
+    h2 span { margin-left: 8px; font-family: "Inter", sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); white-space: nowrap; }
+    .item p { margin-top: 4px; font-size: 15px; color: var(--muted); }
+
+    footer { background: #fff; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: center; padding: 24px; }
+
+    @media (max-width: 900px) {
+      main .wrap { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 64px; }
+      .about { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Avanzo Solutions home"><img src="images/logo.png" alt="Avanzo Solutions" /></a>
+      <a class="btn" href="consultation.html">Get Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="about">
+        <span class="eyebrow">About DPO Desk</span>
+        <h1>Your data protection officer, on one desk.</h1>
+        <p>DPO Desk helps companies follow India's Digital Personal Data Protection Act, 2023 (DPDP Act) and the DPDP Rules, 2025. Our team acts as your Data Protection Officer, and DPO Desk is where we manage that work together.</p>
+        <p>The Act applies to every company in India that handles personal data, and penalties go up to &#8377;250 crore. Most duties apply from 13 May 2027, so now is the time to get ready.</p>
+        <p>You get an expert DPO team and a clear system, without hiring a full in-house privacy team.</p>
+        <a class="btn" href="consultation.html">Get DPDP-ready</a>
+      </div>
+
+      <ul class="list">
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6l2 2 3-4M3 14l2 2 3-4M11 7h10M11 15h10M11 20h10" /></svg></div>
+          <div><h2>Compliance checklist <span>Readiness score</span></h2><p>Shows how ready your company is for the DPDP Act.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.600-6 8-6s8 2 8 6" /></svg></div>
+          <div><h2>Data requests portal <span>Public page</span></h2><p>A page for your company where people can ask to see, correct or delete their data, or withdraw consent, and track the request with a reference number.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l3 2M9 2h6" /></svg></div>
+          <div><h2>Breach management <span>Deadline timers</span></h2><p>Logs data breaches, times the CERT-In 6-hour and Data Protection Board 72-hour deadlines, and prepares the CERT-In report.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></div>
+          <div><h2>Records in one place <span>Audit ready</span></h2><p>Your data processing register, privacy notices, vendor contracts, impact assessments (DPIA) and audits.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M8 21h8M12 17v4" /></svg></div>
+          <div><h2>Client portal <span>Your data only</span></h2><p>Each company sees only its own data, with admin and view-only logins.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" /><circle cx="16" cy="6" r="2" /><circle cx="10" cy="12" r="2" /><circle cx="18" cy="18" r="2" /></svg></div>
+          <div><h2>Admin console <span>Full activity log</span></h2><p>Our DPO team adds clients, staff and logins, and every action is recorded.</p></div>
+        </li>
+        <li class="item">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z" /><path d="M9 12l2 2 4-4" /></svg></div>
+          <div><h2>Secure by design <span>Protected access</span></h2><p>Role-based access, login protection, email verification and audit trails.</p></div>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Avanzo Cyber Security Solutions Pvt. Ltd. All rights reserved. Thrissur &middot; Mangalore</footer>
+</body>
+</html>
