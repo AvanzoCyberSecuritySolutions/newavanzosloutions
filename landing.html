@@ -6,7 +6,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>MyCISO, Incident &amp; DPO | Avanzo Solutions</title>
   <meta name="description" content="Three sides, one shield: MyCISO, Incident and DPO from Avanzo Cyber Security Solutions." />
-  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="icon" href="images/logo-az.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Chakra+Petch:wght@600;700&family=Quicksand:wght@600&family=Raleway:wght@700;800&display=swap" rel="stylesheet" />
@@ -22,8 +22,8 @@
     header { background: #e3f5ef; }
     header .wrap { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     /* logo.png has a lot of empty padding, so crop it to the visible mark */
-    .brand { display: block; height: 58px; overflow: hidden; }
-    .brand img { height: 124px; width: auto; margin-top: -31px; }
+    .brand { display: block; height: 58px; }
+    .brand img { height: 58px; width: auto; }
     .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 15px; background: #1e3a75; color: #fff; }
 
     main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
@@ -72,19 +72,90 @@
     .index span { display: block; font-size: 15px; color: #3d4a61; }
     .btn.cta { margin-top: 48px; }
 
+    /* ---- WebGL hero + motion ---- */
+    .hero { position: relative; overflow: hidden; min-height: calc(100vh - 72px); display: flex; align-items: center; }
+    .hero .stage { position: relative; z-index: 1; width: 100%; pointer-events: none; }
+    .hero .stage a { pointer-events: auto; }
+    .gl-canvas { position: absolute; inset: 0; z-index: 0; display: block; touch-action: pan-y; }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, rgba(6,14,31,.85) 0%, rgba(6,14,31,.45) 38%, transparent 62%); opacity: 0; transition: opacity .6s; }
+    .hero.gl::after { opacity: 1; }
+    .hero.gl .emblem { visibility: hidden; }
+    .eyebrow, h1, h1 span, .lead, .actions, .scroll-hint { animation: rise .9s cubic-bezier(.2,.8,.2,1) backwards; }
+    .eyebrow { animation-delay: .1s; } h1 { animation-delay: .25s; } h1 span { animation-delay: .4s; display: block; background-size: 220% 100%; animation: rise .9s .4s cubic-bezier(.2,.8,.2,1) backwards; }
+    .lead { animation-delay: .55s; } .actions { animation-delay: .7s; } .scroll-hint { animation-delay: 1.2s; }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+    .btn { position: relative; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+    .btn::after { content: ""; position: absolute; left: var(--bx, 50%); top: var(--by, 50%); width: 180px; height: 180px; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255,255,255,.35), transparent 65%); opacity: 0; transition: opacity .25s; pointer-events: none; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(30,58,117,.35); }
+    .btn:hover::after { opacity: 1; }
+    .btn.glow { background: #2a9d7c; color: #fff; }
+    .btn.glow:hover { background: #31ad8a; }
+    .btn.ghost { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(184,195,214,.5); color: #e8eefc; }
+    .btn.ghost:hover { box-shadow: inset 0 0 0 1.5px #5fc4a4, 0 10px 28px rgba(0,0,0,.25); }
+    .gl-label { position: absolute; left: 0; top: 0; z-index: 2; display: grid; gap: 1px; padding: 6px 12px; border-left: 2px solid var(--c); background: rgba(6,14,31,.72); backdrop-filter: blur(6px); transition: background .25s, box-shadow .25s; will-change: transform; }
+    .gl-label i { font: 600 11px Inter, sans-serif; font-style: normal; letter-spacing: .16em; color: var(--c); }
+    .gl-label b { font: 700 21px "Chakra Petch", sans-serif; color: #fff; }
+    .gl-label span { font-size: 10.5px; font-weight: 600; letter-spacing: .14em; color: #aab6cc; }
+    .gl-label.on { background: rgba(16,30,60,.92); box-shadow: 0 0 0 1px var(--c); }
+    .proof { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 36px; padding-top: 22px; border-top: 1px solid rgba(184,195,214,.18); font-size: 13.5px; color: #93a2bd; animation: rise .9s .85s cubic-bezier(.2,.8,.2,1) backwards; }
+    .proof span::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 9px; border-radius: 50%; background: #5fc4a4; vertical-align: 1px; }
+    .scroll-hint { position: absolute; left: 50%; bottom: 20px; z-index: 1; width: 24px; height: 40px; margin-left: -12px; border: 2px solid rgba(184,195,214,.5); border-radius: 14px; }
+    .scroll-hint::before { content: ""; position: absolute; left: 50%; top: 7px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: #5fc4a4; animation: wheel 1.8s infinite; }
+    .hint-tip { position: absolute; z-index: 1; right: max(24px, calc((100% - 1132px) / 2)); bottom: 24px; font-size: 13px; letter-spacing: .08em; color: #8fa0bd; pointer-events: none; }
+    .reveal { opacity: 0; transform: translateY(34px); transition: opacity .8s cubic-bezier(.2,.8,.2,1) var(--d, 0ms), transform .8s cubic-bezier(.2,.8,.2,1) var(--d, 0ms); }
+    .reveal.in { opacity: 1; transform: none; }
+    .index { perspective: 1000px; }
+    .index a { position: relative; padding: 22px 20px 24px; border-radius: 0 0 16px 16px; transform: rotateX(var(--rx, 0)) rotateY(var(--ry, 0)); transition: transform .25s, box-shadow .3s, background .3s, opacity .8s var(--d, 0ms); background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.75), rgba(255,255,255,.25) 70%); }
+    .index a:hover { transform: translateY(-5px) rotateX(var(--rx, 0)) rotateY(var(--ry, 0)); box-shadow: 0 18px 40px -16px rgba(10,22,48,.35); }
+    .index a.reveal:not(.in) { transform: translateY(34px); }
+    .index a.reveal.in { transform: rotateX(var(--rx, 0)) rotateY(var(--ry, 0)); }
+    .index a.reveal.in:hover { transform: translateY(-5px) rotateX(var(--rx, 0)) rotateY(var(--ry, 0)); }
+    @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+    @keyframes shimmer { to { background-position: 100% 0; } }
+    @keyframes pulse { 70% { box-shadow: 0 0 0 16px rgba(95,196,164,0); } 100% { box-shadow: 0 0 0 0 rgba(95,196,164,0); } }
+    @keyframes wheel { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(14px); } }
+
     @media (max-width: 860px) {
+      .hero::after { background: linear-gradient(180deg, rgba(6,14,31,.8), rgba(6,14,31,.2) 60%); }
+      .actions, .proof { justify-content: center; }
+      .gl-label { padding: 4px 9px; } .gl-label b { font-size: 16px; }
+      .hint-tip { display: none; }
       .stage { grid-template-columns: 1fr; text-align: center; }
       .lead { margin-left: auto; margin-right: auto; }
       .index { grid-template-columns: 1fr; }
     }
-    @media (prefers-reduced-motion: reduce) { .piece, .trace, .ripple { animation: none; } .trace, .ripple { display: none; } .piece, .index a { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .eyebrow, h1, h1 span, .lead, .actions, .btn.glow, .scroll-hint::before { animation: none; } .reveal { opacity: 1; transform: none; } .piece, .trace, .ripple { animation: none; } .trace, .ripple { display: none; } .piece, .index a { transition: none; } }
+
+    /* header matches index.html */
+    .site-header { position: sticky; top: 0; z-index: 100; background: rgba(6,14,31,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(148,163,184,.16); }
+    .site-header .wrap { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .site-header .brand, .site-header .brand img { height: 64px; width: auto; }
+    .site-header .brand img { filter: brightness(0) invert(1); }
+    .nav { display: flex; align-items: center; gap: 32px; }
+    .nav a { font-weight: 500; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #c3cde0; transition: color .2s; }
+    .nav a:hover { color: #5fc4a4; }
+    .nav-actions { display: flex; gap: 10px; }
+    .nav-actions .btn { min-height: 0; padding: 10px 18px; font-size: 14px; background: #2a9d7c; color: #fff; border: 1.5px solid transparent; }
+    .nav-actions .btn:hover { background: #31ad8a; }
+    .nav-actions .btn.outline { background: transparent; color: #fff; border-color: rgba(195,205,224,.4); }
+    .nav-actions .btn.outline:hover { border-color: #fff; background: transparent; }
+    @media (max-width: 860px) { .nav { display: none; } .site-header .brand, .site-header .brand img { height: 52px; } .nav-actions .btn.outline { display: none; } }
   </style>
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <div class="wrap">
-      <a href="index.html" class="brand" aria-label="Avanzo Solutions home"><img src="images/logo.png" alt="Avanzo Solutions" /></a>
-      <a class="btn" href="consultation.html">Get Consultation</a>
+      <a href="index.html" class="brand" aria-label="Avanzo Solutions home"><img src="images/logo-az.png" alt="Avanzo Solutions" /></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#process">How We Work</a>
+        <a href="index.html#products">Products</a>
+        <a href="client.html">Clients</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn outline" href="contact.html">Contact</a>
+        <a class="btn" href="consultation.html">Get Consultation</a>
+      </div>
     </div>
   </header>
 
@@ -95,6 +166,11 @@
         <p class="eyebrow">MyCISO &middot; Incident &middot; DPO</p>
         <h1>Protect, respond and <span>stay compliant.</span></h1>
         <p class="lead">Three products from Avanzo, built on more than two decades of cybercrime investigation experience.</p>
+        <div class="actions">
+          <a class="btn glow" href="consultation.html">Get protected today</a>
+          <a class="btn ghost" href="#story-title">See the three sides</a>
+        </div>
+        <div class="proof"><span>20+ years of cybercrime investigation</span><span>Real-time endpoint protection</span><span>DPDP compliance</span></div>
       </div>
 
       <svg class="emblem" viewBox="-235 -262 470 530" role="group" aria-label="One shield made of three products: MyCISO, Incident and DPO">
@@ -136,20 +212,26 @@
         </g>
       </svg>
     </div>
-
+    <span class="hint-tip" aria-hidden="true">Move your mouse &middot; click a product</span>
     </div>
 
     <section class="story" aria-labelledby="story-title">
-      <h2 id="story-title">Three sides. One shield.</h2>
-      <p class="story-lead">An attack rarely stops at one device, one team or one rule. So our answer has three sides, and each one supports the other two.</p>
+      <h2 id="story-title" class="reveal">Three sides. One shield.</h2>
+      <p class="story-lead reveal">An attack rarely stops at one device, one team or one rule. So our answer has three sides, and each one supports the other two.</p>
       <div class="index">
-        <a href="https://myciso.avanzosolutions.in/" target="_blank" rel="noopener noreferrer" style="--accent:#ff5c72"><em>Before it strikes</em><strong>MyCISO</strong><span>Watches your devices in real time and stops malware, ransomware and zero-day exploits.</span></a>
-        <a href="consultation.html" style="--accent:#5fc4a4"><em>When it happens</em><strong>Incident</strong><span>Keeps every security incident organised, from the first report to closure.</span></a>
-        <a href="dpo.html" style="--accent:#7fa6ef"><em>Every day after</em><strong>DPO</strong><span>Our team acts as your Data Protection Officer and manages your DPDP compliance.</span></a>
+        <a class="reveal" href="https://myciso.avanzosolutions.in/" target="_blank" rel="noopener noreferrer" style="--accent:#ff5c72"><em>Before it strikes</em><strong>MyCISO</strong><span>Watches your devices in real time and stops malware, ransomware and zero-day exploits.</span></a>
+        <a class="reveal" href="consultation.html" style="--accent:#5fc4a4"><em>When it happens</em><strong>Incident</strong><span>Keeps every security incident organised, from the first report to closure.</span></a>
+        <a class="reveal" href="dpo.html" style="--accent:#7fa6ef"><em>Every day after</em><strong>DPO</strong><span>Our team acts as your Data Protection Officer and manages your DPDP compliance.</span></a>
       </div>
-      <a class="btn cta" href="consultation.html">Build your shield</a>
+      <a class="btn cta glow reveal" href="consultation.html">Build your shield</a>
     </section>
   </main>
+
+  <script type="importmap">
+  { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+  <script src="js/landing-fx.js"></script>
+  <script type="module" src="js/landing-gl.js"></script>
 
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Avanzo Solutions | Cyber Security, Investigation &amp; Compliance</title>
   <meta name="description" content="Avanzo Cyber Security Solutions protects businesses with threat detection, cybercrime investigation, compliance and 24/7 expert support." />
-  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="icon" href="images/logo-az.png" type="image/png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -89,27 +89,32 @@
     /* Header */
     .site-header {
       position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 100;
-      background: rgba(255,255,255,.9);
-      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(15,23,42,.06);
+      background: rgba(6,14,31,.82);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(148,163,184,.16);
     }
     .site-header .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     /* logo.png has a lot of empty padding, so crop it to the visible mark */
-    .brand { display: block; height: 58px; overflow: hidden; }
-    .brand img { height: 124px; width: auto; margin-top: -31px; }
+    .brand { display: block; height: 64px; }
+    .brand img { height: 64px; width: auto; filter: brightness(0) invert(1); }
     .nav { display: flex; align-items: center; gap: 32px; }
-    .nav a.link { font-weight: 500; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #334155; transition: color .2s; }
-    .nav a.link:hover { color: var(--blue); }
+    .nav a.link { font-weight: 500; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #c3cde0; transition: color .2s; }
+    .nav a.link:hover { color: #5fc4a4; }
+    .site-header .btn-outline { background: transparent; border-color: rgba(195,205,224,.4); color: #fff; }
+    .site-header .btn-outline:hover { border-color: #fff; }
+    .site-header .btn-dark { background: #2a9d7c; color: #fff; }
+    .site-header .btn-dark:hover { background: #31ad8a; }
+    .site-header .menu-toggle { color: #fff; }
     .nav-actions { display: flex; gap: 10px; }
     .nav-actions .btn { padding: 10px 18px; font-size: 14px; }
     .menu-toggle { display: none; background: none; border: 0; font-size: 22px; color: var(--navy); padding: 8px; cursor: pointer; }
     .mobile-nav {
       display: none; position: fixed; top: var(--header-h); left: 0; right: 0; z-index: 99;
-      background: #fff; border-bottom: 1px solid var(--line); padding: 12px 24px 24px;
+      background: #0a1630; border-bottom: 1px solid rgba(148,163,184,.16); padding: 12px 24px 24px;
       box-shadow: 0 20px 40px -20px rgba(15,23,42,.25);
     }
     .mobile-nav.open { display: block; }
-    .mobile-nav a.link { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 500; }
+    .mobile-nav a.link { display: block; padding: 14px 0; border-bottom: 1px solid rgba(148,163,184,.16); font-weight: 500; color: #e3e9f5; }
     .mobile-nav .btn { width: 100%; justify-content: center; margin-top: 12px; }
 
     /* ============ 3D STAGE ============ */
@@ -387,7 +392,7 @@
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand" aria-label="Avanzo Solutions home">
-        <img src="images/logo.png" alt="Avanzo Solutions" />
+        <img src="images/logo-az.png" alt="Avanzo Solutions" />
       </a>
       <nav class="nav" aria-label="Main">
         <a class="link" href="#process">How We Work</a>
