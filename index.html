@@ -16,12 +16,12 @@
   <script type="importmap">
     {
       "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/"
       }
     }
   </script>
-  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="./vendor/lenis.min.js"></script>
 
   <style>
     :root {
@@ -372,10 +372,6 @@
       .container { padding: 0 16px; }
       .feature-grid, .product-grid, .leader-grid, .footer-grid { grid-template-columns: 1fr; }
       .hero3d h1 { font-size: 38px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
@@ -848,7 +844,7 @@
 
       // Reveal sections on scroll
       var els = document.querySelectorAll(".reveal");
-      if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      if (!("IntersectionObserver" in window)) {
         els.forEach(function (el) { el.classList.add("in"); });
         return;
       }
@@ -887,7 +883,7 @@ import { LineGeometry } from "three/addons/lines/LineGeometry.js";
 
 const root = document.documentElement;
 const canvas = document.getElementById("webgl");
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reducedMotion = false; // scroll animation must always run, even when Windows "animation effects" are off
 
 function hasWebGL() {
   try {
