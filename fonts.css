@@ -1,0 +1,35 @@
+/* Heading and subheading font: Neue Montreal.
+   Put the licensed font files in /fonts using the names below.
+   Until then, visitors without the font installed see Inter. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap');
+
+@font-face {
+  font-family: "Neue Montreal";
+  font-weight: 600;
+  font-display: swap;
+  src: local("Neue Montreal SemiBold"), local("NeueMontreal-SemiBold"),
+       url("fonts/NeueMontreal-SemiBold.woff2") format("woff2"),
+       url("fonts/NeueMontreal-SemiBold.otf") format("opentype");
+}
+@font-face {
+  font-family: "Neue Montreal";
+  font-weight: 700;
+  font-display: swap;
+  src: local("Neue Montreal Bold"), local("NeueMontreal-Bold"),
+       url("fonts/NeueMontreal-Bold.woff2") format("woff2"),
+       url("fonts/NeueMontreal-Bold.otf") format("opentype");
+}
+
+:root { --font-heading: "Neue Montreal", "Inter", system-ui, sans-serif; }
+
+/* Headings: Bold */
+h1, h2, h3.text-3xl {
+  font-family: var(--font-heading) !important;
+  font-weight: 700 !important;
+}
+
+/* Subheadings: SemiBold */
+h3:not(.text-3xl), h4, .faq-item summary, .about-item > * > strong, .about-item > strong, .item h2 {
+  font-family: var(--font-heading) !important;
+  font-weight: 600 !important;
+}
