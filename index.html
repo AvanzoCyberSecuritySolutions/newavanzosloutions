@@ -773,7 +773,9 @@
         { src: "images/badges/scanon-white.png", corner: 1, ratio: 565 / 120, size: 1, color: "#4c8dff", alt: "ScanOn" },
         { src: "images/badges/archiva-white.png", corner: 3, ratio: 806 / 192, size: 1, color: "#d4a94e", alt: "Archiva" },
         { src: "images/badges/cybersol-white.png", corner: 4, ratio: 600 / 124, size: 1, color: "#2fd4e0", href: "cybersol.html", alt: "CyberSol" },
-        { text: "DPO", corner: 5, ratio: 2.5, size: 1, color: "#7fa6ef", href: "dpo.html", font: "Oxanium", fontWeight: "600", fontScale: 0.56, letterSpacing: "8px", alt: "DPO" }
+        { text: "DPO", corner: 5, ratio: 2.5, size: 1, color: "#7fa6ef", href: "dpo.html", font: "Oxanium", fontWeight: "600", fontScale: 0.56, letterSpacing: "8px", alt: "DPO" },
+        // corner-only: keeps the glowing node on the sixth corner, but carries no bubble
+        { text: "Incident", corner: 2, ratio: 4.1, size: 1, color: "#5fc4a4", alt: "Incident", hidden: true }
       ];
 
       // Static emblem, used when WebGL is not available
@@ -1609,6 +1611,7 @@ function init() {
       bd.labelMat.uniforms.time.value = time;
       bd.labelMat.uniforms.boost.value = 0.35 * bd.hover + 0.3 * arrive;
       bd.discMat.opacity = smooth(pl) * G * fade;
+      if (bd.b.hidden) { bd.bubble.visible = false; bd.labelMat.uniforms.opacity.value = 0; bd.discMat.opacity = 0; }
       // fixed draw order per bubble: it never flips, so nothing pops when two bubbles cross
       bd.disc.renderOrder = 10 + k * 2;
       bd.label.renderOrder = 11 + k * 2;
