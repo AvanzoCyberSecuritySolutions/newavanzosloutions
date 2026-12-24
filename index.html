@@ -261,7 +261,10 @@
     .product:hover { transform: translateY(-6px); border-color: rgba(95,196,164,.45); background: rgba(255,255,255,.06); }
     .product-logo { height: 150px; display: grid; place-items: center; background: rgba(255,255,255,.95); }
     .product-logo img { max-height: 92px; width: auto; }
-    .product-logo .wordmark { font-family: "Raleway", sans-serif; font-weight: 800; font-size: 40px; color: #0a3cff; }
+    .product-logo.logo-pryvie { background: linear-gradient(90deg, #f6841f 0%, rgba(246,132,31,.7) 14%, rgba(246,132,31,0) 36%), radial-gradient(circle at 50% 45%, #fff 0, rgba(255,255,255,0) 58%), linear-gradient(135deg, #d6ebff 0%, #8ec5ff 100%); }
+    .product-logo.logo-pryvie img { max-height: 116px; filter: drop-shadow(0 6px 10px rgba(23,19,68,.18)); }
+    .product-logo.logo-cyberhulk img { max-height: 120px; }
+    .product-logo.logo-cybersol img { width: 80%; max-width: 340px; max-height: 120px; height: auto; object-fit: contain; }
     .product-body { padding: 28px; display: flex; flex-direction: column; flex: 1; }
     .product-body .kind { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--teal); font-weight: 600; }
     .product-body h3 { margin-top: 8px; font-size: 24px; font-weight: 800; }
@@ -518,7 +521,7 @@
             <div class="about-item"><i class="fa-solid fa-shield-halved"></i><div><strong>CyberSol<span>Complete protection</span></strong><p>Our all-in-one package for organisations. It protects sensitive data, supports compliance and keeps operations running.</p></div></div>
             <div class="about-item"><i class="fa-solid fa-mobile-screen"></i><div><strong>Cyber Hulk<span>Free app</span></strong><p>Threat alerts, a password checker, a network scanner and security guides, free for anyone.</p></div></div>
             <div class="about-item"><i class="fa-solid fa-laptop-code"></i><div><strong>MyCISO<span>Endpoint protection</span></strong><p>Real-time monitoring and machine learning that stop malware, ransomware and zero-day exploits on your devices.</p></div></div>
-            <div class="about-item"><i class="fa-solid fa-user-shield"></i><div><strong>DPO Desk<span>DPDP compliance</span></strong><p>Our team acts as your Data Protection Officer, with one platform for your DPDP Act checklist, data requests, breach deadlines and records.</p></div></div>
+            <div class="about-item"><i class="fa-solid fa-user-shield"></i><div><strong>Pryvie<span>DPDP compliance</span></strong><p>Our team acts as your Data Protection Officer, with one platform for your DPDP Act checklist, data requests, breach deadlines and records.</p></div></div>
             <div class="about-item"><i class="fa-solid fa-magnifying-glass"></i><div><strong>ScanOn<span>Launching soon</span></strong><p>Checks phones and laptops for viruses, malware and hidden apps at the service counter.</p></div></div>
             <div class="about-item"><i class="fa-solid fa-file-shield"></i><div><strong>Archiva<span>Launching soon</span></strong><p>Gives every document a unique ID so it can be traced to its source and cannot be duplicated.</p></div></div>
             <div class="about-item"><i class="fa-solid fa-satellite-dish"></i><div><strong>Vaelon<span>In development</span></strong><p>Turns publicly available information into intelligence that investigators can act on.</p></div></div>
@@ -536,7 +539,7 @@
           </div>
           <div class="product-grid">
             <a class="product reveal" href="cybersol.html">
-              <div class="product-logo"><img src="images/product.png" alt="CyberSol logo" loading="lazy" /></div>
+              <div class="product-logo logo-cybersol"><img src="images/cybersol-logo.png" alt="CyberSol logo" loading="lazy" /></div>
               <div class="product-body">
                 <span class="kind">Complete protection</span>
                 <h3>CyberSol</h3>
@@ -545,7 +548,7 @@
               </div>
             </a>
             <a class="product reveal" href="https://cyberhulk.avanzosolutions.in/" target="_blank" rel="noopener">
-              <div class="product-logo"><img src="images/Cyber Hulk Logo with Box.png" alt="Cyber Hulk logo" loading="lazy" /></div>
+              <div class="product-logo logo-cyberhulk"><img src="images/cyberhulk-logo.png" alt="Cyber Hulk logo" loading="lazy" /></div>
               <div class="product-body">
                 <span class="kind">Free app</span>
                 <h3>Cyber Hulk</h3>
@@ -563,10 +566,10 @@
               </div>
             </a>
             <a class="product reveal" href="dpo.html">
-              <div class="product-logo"><span class="wordmark">DPO Desk</span></div>
+              <div class="product-logo logo-pryvie"><img src="images/pryvie-logo.png" alt="Pryvie logo" loading="lazy" /></div>
               <div class="product-body">
                 <span class="kind">DPDP compliance</span>
-                <h3>DPO Desk</h3>
+                <h3>Pryvie</h3>
                 <p>Our team acts as your Data Protection Officer, with one platform to manage your DPDP Act checklist, data requests, breach deadlines and privacy records.</p>
                 <span class="more">Learn more <i class="fa-solid fa-arrow-right"></i></span>
               </div>
@@ -715,7 +718,7 @@
                 <li><a href="#products">ScanOn</a></li>
                 <li><a href="#products">Archiva</a></li>
                 <li><a href="#products">Vaelon</a></li>
-                <li><a href="dpo.html">DPO Desk</a></li>
+                <li><a href="dpo.html">Pryvie</a></li>
               </ul>
             </div>
             <div>
@@ -772,7 +775,7 @@
         { src: "images/badges/scanon-white.png", corner: 1, ratio: 565 / 120, size: 1, color: "#4c8dff", alt: "ScanOn" },
         { src: "images/badges/archiva-white.png", corner: 3, ratio: 806 / 192, size: 1, color: "#d4a94e", alt: "Archiva" },
         { src: "images/badges/cybersol-white.png", corner: 4, ratio: 600 / 124, size: 1, color: "#2fd4e0", href: "cybersol.html", alt: "CyberSol" },
-        { text: "DPO", corner: 5, ratio: 2.5, size: 1, color: "#7fa6ef", href: "dpo.html", font: "Oxanium", fontWeight: "600", fontScale: 0.56, letterSpacing: "8px", alt: "DPO" },
+        { text: "Pryvie", corner: 5, ratio: 2.5, size: 1, color: "#7fa6ef", href: "dpo.html", font: "Oxanium", fontWeight: "600", fontScale: 0.56, letterSpacing: "4px", alt: "Pryvie" },
         // corner-only: keeps the glowing node on the sixth corner, but carries no bubble
         { text: "Incident", corner: 2, ratio: 4.1, size: 1, color: "#5fc4a4", alt: "Incident", hidden: true }
       ];
