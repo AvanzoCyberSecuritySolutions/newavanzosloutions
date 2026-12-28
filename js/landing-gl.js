@@ -31,7 +31,7 @@ async function start() {
   const canvas = renderer.domElement;
   canvas.className = 'gl-canvas';
   canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', 'Three stacked layers of protection: MyCISO, Incident and Pryvie. Click a layer to open it.');
+  canvas.setAttribute('aria-label', 'Three stacked layers of protection: Azios, Incident and Pryvie. Click a layer to open it.');
   hero.prepend(canvas);
 
   const BG = 0x060e1f;
@@ -75,7 +75,7 @@ async function start() {
   let labelHover = -1;
   const SIZE = 3.6, N = 30, GAP = 1.9;
   const defs = [
-    { accent: 0x5fc4a4, css: '#5fc4a4', name: 'MyCISO', role: 'ENDPOINT PROTECTION', tag: '01' },
+    { accent: 0x5fc4a4, css: '#5fc4a4', name: 'Azios', role: 'ENDPOINT PROTECTION', tag: '01' },
     { accent: 0x7fa6ef, css: '#7fa6ef', name: 'Incident', role: 'RESPONSE', tag: '02' },
     { accent: 0xa79bd8, css: '#a79bd8', name: 'Pryvie', role: 'DATA PROTECTION', tag: '03' },
   ];
