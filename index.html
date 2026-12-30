@@ -336,13 +336,11 @@
     .footer-grid { display: grid; grid-template-columns: 1.3fr 1.3fr 0.9fr 1.2fr; gap: 40px; }
     .site-footer h4 { margin: 0 0 18px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #fff; }
     .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 15px; }
-    .site-footer ul.footer-products { grid-template-columns: repeat(2, 1fr); grid-auto-flow: column; grid-template-rows: repeat(4, auto); column-gap: 48px; justify-items: start; align-content: start; }
-    .footer-products-col { width: fit-content; } /* heading centres over both columns */
-    .footer-products-col h4 { text-align: center; }
+    .site-footer ul.footer-products { grid-template-columns: repeat(2, max-content); grid-auto-flow: column; grid-template-rows: repeat(4, auto); column-gap: 48px; justify-items: start; align-content: start; }
     .site-footer a:hover { color: #fff; }
     .footer-brand strong { font-family: "Raleway", sans-serif; color: #fff; font-size: 20px; }
     .footer-brand p { margin-top: 12px; font-size: 15px; max-width: 300px; }
-    .footer-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+    .footer-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; text-align: center; }
 
     /* Reveal on scroll */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
@@ -378,6 +376,8 @@
     }
   </style>
   <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="consent.css" />
+  <script src="js/consent.js" defer></script>
 </head>
 <body>
   <!-- 3D background layers -->
@@ -735,13 +735,16 @@
               <ul>
                 <li><a href="tel:+917034109710"><i class="fa-solid fa-phone" style="width:18px"></i> +91 7034 1097 10</a></li>
                 <li><a href="tel:+917356111128"><i class="fa-solid fa-phone" style="width:18px"></i> +91 7356 1111 28</a></li>
-                <li><a href="mailto:info@avanzosolutions.in"><i class="fa-solid fa-envelope" style="width:18px"></i> info@avanzosolutions.in</a></li>
+                <li><a href="mailto:info@avanzo.in"><i class="fa-solid fa-envelope" style="width:18px"></i> info@avanzo.in</a></li>
               </ul>
             </div>
           </div>
           <div class="footer-bottom">
-            <span>&copy; <span id="year">2026</span> Avanzo Cyber Security Solutions Pvt. Ltd. All rights reserved.</span>
-            <span>Thrissur &middot; Mangalore</span>
+            <div style="flex-basis:100%">&copy; <span id="year">2026</span> Avanzo Cyber Security Solutions Pvt. Ltd. All rights reserved.</div>
+            <div style="flex-basis:100%">CIN: U72900KL2010PTC026276. Registered office: NRA 89, Whitefield, Puthurkara.</div>
+            <div style="flex-basis:100%">Tel: <a href="tel:04872988751" style="color:inherit;text-decoration:underline">0487 2988751</a>. Email: <a href="mailto:info@avanzo.in" style="color:inherit;text-decoration:underline">info@avanzo.in</a>.</div>
+            <div style="flex-basis:100%">Contact for queries and grievances: Pattathil Pranav Menon, Data Protection Officer, <a href="mailto:dpo@avanzo.in" style="color:inherit;text-decoration:underline">dpo@avanzo.in</a>.</div>
+            <div style="flex-basis:100%"><a href="privacy.html" style="color:inherit;text-decoration:underline">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html" style="color:inherit;text-decoration:underline">Terms and Conditions</a> &nbsp;|&nbsp; <a href="data-protection.html" style="color:inherit;text-decoration:underline">Data Protection</a> &nbsp;|&nbsp; <a href="#" style="color:inherit;text-decoration:underline" data-cookie-settings>Cookie Settings</a> &nbsp;|&nbsp; <a href="posh-policy.html" style="color:inherit;text-decoration:underline">POSH Policy</a></div>
           </div>
         </div>
       </footer>
